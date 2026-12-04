@@ -1,0 +1,19 @@
+/*
+ * Problem: Search an element in an array
+ * Problem ID: SEARCHINARR
+ * Difficulty: Easy
+ * Language: 42
+ * Runtime: 0.02 sec
+ * Memory: N/A
+ * Synced From: CodeChef
+ * Date: 2026-12-04
+ */
+
+string solve(int N, int X, const vector<int>& A) {
+    for(int i=0;i<N;i++){
+        if(A[i]==X){
+            return "YES";
+        }
+    }
+     return "NO";
+}
