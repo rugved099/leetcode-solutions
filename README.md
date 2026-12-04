@@ -1,6 +1,6 @@
-# LeetCode Solutions
+# LeetCode & CodeChef Solutions
 
-Total Solved: 43
+Total Solved: 44
 
 ## Easy
 
@@ -36,6 +36,7 @@ Total Solved: 43
 - Count Commas in Range ([C++](Easy/4245_Count_Commas_in_Range.cpp))
 - Construct Uniform Parity Array I ([C++](Easy/4256_Construct_Uniform_Parity_Array_I.cpp))
 - Smallest Stable Index I ([C++](Easy/4284_Smallest_Stable_Index_I.cpp))
+- [CodeChef] Search an element in an array ([42](CodeChef/Easy/SEARCHINARR_Search_an_element_in_an_array.txt))
 
 ## Medium
 
@@ -59,7 +60,7 @@ Total Solved: 43
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 32 |
+| Easy | 33 |
 | Medium | 11 |
 | Hard | 0 |
 
