@@ -1,9 +1,10 @@
-# LeetCode & CodeChef Solutions
+# LeetCode Solutions
 
-Total Solved: 44
+Total Solved: 45
 
 ## Easy
 
+- Sort Array By Parity ([C++](Easy/0941_Sort_Array_By_Parity.cpp))
 - Merge Two Sorted Lists ([C++](Easy/0021_Merge_Two_Sorted_Lists.cpp))
 - Remove Duplicates from Sorted List ([C++](Easy/0083_Remove_Duplicates_from_Sorted_List.cpp))
 - Linked List Cycle ([C++](Easy/0141_Linked_List_Cycle.cpp))
@@ -36,7 +37,7 @@ Total Solved: 44
 - Count Commas in Range ([C++](Easy/4245_Count_Commas_in_Range.cpp))
 - Construct Uniform Parity Array I ([C++](Easy/4256_Construct_Uniform_Parity_Array_I.cpp))
 - Smallest Stable Index I ([C++](Easy/4284_Smallest_Stable_Index_I.cpp))
-- [CodeChef] Search an element in an array ([42](CodeChef/Easy/SEARCHINARR_Search_an_element_in_an_array.txt))
+- Search an element in an array ([42](CodeChef/Easy/SEARCHINARR_Search_an_element_in_an_array.txt))
 
 ## Medium
 
@@ -60,7 +61,7 @@ Total Solved: 44
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 33 |
+| Easy | 34 |
 | Medium | 11 |
 | Hard | 0 |
 
