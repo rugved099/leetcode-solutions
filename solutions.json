@@ -286,6 +286,20 @@
     "path": "Medium/0909_Stone_Game.cpp"
   },
   {
+    "platform": "LeetCode",
+    "problemId": "941",
+    "problemTitle": "Sort Array By Parity",
+    "problemSlug": "sort-array-by-parity",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "20.6 MB",
+    "submissionId": "2210026275",
+    "timestamp": "1796479942",
+    "path": "Easy/0941_Sort_Array_By_Parity.cpp"
+  },
+  {
     "problemId": "1018",
     "problemTitle": "Largest Perimeter Triangle",
     "problemSlug": "largest-perimeter-triangle",
