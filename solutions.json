@@ -169,6 +169,20 @@
     "path": "Easy/0231_Power_of_Two.cpp"
   },
   {
+    "platform": "LeetCode",
+    "problemId": "232",
+    "problemTitle": "Implement Queue using Stacks",
+    "problemSlug": "implement-queue-using-stacks",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "10.1 MB",
+    "submissionId": "2211700392",
+    "timestamp": "1796663215",
+    "path": "Easy/0232_Implement_Queue_using_Stacks.cpp"
+  },
+  {
     "problemId": "237",
     "problemTitle": "Delete Node in a Linked List",
     "problemSlug": "delete-node-in-a-linked-list",
