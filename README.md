@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-Total Solved: 45
+Total Solved: 46
 
 ## Easy
 
-- Sort Array By Parity ([C++](Easy/0941_Sort_Array_By_Parity.cpp))
+- Implement Queue using Stacks ([C++](Easy/0232_Implement_Queue_using_Stacks.cpp))
 - Merge Two Sorted Lists ([C++](Easy/0021_Merge_Two_Sorted_Lists.cpp))
 - Remove Duplicates from Sorted List ([C++](Easy/0083_Remove_Duplicates_from_Sorted_List.cpp))
 - Linked List Cycle ([C++](Easy/0141_Linked_List_Cycle.cpp))
@@ -18,6 +18,7 @@ Total Solved: 45
 - Perfect Number ([C++](Easy/0507_Perfect_Number.cpp))
 - Self Dividing Numbers ([C++](Easy/0728_Self_Dividing_Numbers.cpp))
 - Lemonade Change ([C++](Easy/0890_Lemonade_Change.cpp))
+- Sort Array By Parity ([C++](Easy/0941_Sort_Array_By_Parity.cpp))
 - Largest Perimeter Triangle ([C++](Easy/1018_Largest_Perimeter_Triangle.cpp))
 - Complement of Base 10 Integer ([C++](Easy/1054_Complement_of_Base_10_Integer.cpp))
 - Consecutive Characters ([C++](Easy/1542_Consecutive_Characters.cpp))
@@ -61,7 +62,7 @@ Total Solved: 45
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 34 |
+| Easy | 35 |
 | Medium | 11 |
 | Hard | 0 |
 
