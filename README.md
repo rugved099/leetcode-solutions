@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-Total Solved: 46
+Total Solved: 47
 
 ## Easy
 
-- Implement Queue using Stacks ([C++](Easy/0232_Implement_Queue_using_Stacks.cpp))
+- Reverse String ([C++](Easy/0344_Reverse_String.cpp))
 - Merge Two Sorted Lists ([C++](Easy/0021_Merge_Two_Sorted_Lists.cpp))
 - Remove Duplicates from Sorted List ([C++](Easy/0083_Remove_Duplicates_from_Sorted_List.cpp))
 - Linked List Cycle ([C++](Easy/0141_Linked_List_Cycle.cpp))
@@ -14,6 +14,7 @@ Total Solved: 46
 - Remove Linked List Elements ([C++](Easy/0203_Remove_Linked_List_Elements.cpp))
 - Reverse Linked List ([C++](Easy/0206_Reverse_Linked_List.cpp))
 - Power of Two ([C++](Easy/0231_Power_of_Two.cpp))
+- Implement Queue using Stacks ([C++](Easy/0232_Implement_Queue_using_Stacks.cpp))
 - Add Digits ([C++](Easy/0258_Add_Digits.cpp))
 - Perfect Number ([C++](Easy/0507_Perfect_Number.cpp))
 - Self Dividing Numbers ([C++](Easy/0728_Self_Dividing_Numbers.cpp))
@@ -62,7 +63,7 @@ Total Solved: 46
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 35 |
+| Easy | 36 |
 | Medium | 11 |
 | Hard | 0 |
 
