@@ -223,6 +223,20 @@
   },
   {
     "platform": "LeetCode",
+    "problemId": "342",
+    "problemTitle": "Power of Four",
+    "problemSlug": "power-of-four",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "2 ms",
+    "memory": "7.9 MB",
+    "submissionId": "2213208807",
+    "timestamp": "1796824519",
+    "path": "Easy/0342_Power_of_Four.cpp"
+  },
+  {
+    "platform": "LeetCode",
     "problemId": "344",
     "problemTitle": "Reverse String",
     "problemSlug": "reverse-string",
