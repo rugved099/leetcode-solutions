@@ -250,6 +250,20 @@
     "path": "Easy/0344_Reverse_String.cpp"
   },
   {
+    "platform": "LeetCode",
+    "problemId": "345",
+    "problemTitle": "Reverse Vowels of a String",
+    "problemSlug": "reverse-vowels-of-a-string",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "2 ms",
+    "memory": "10.2 MB",
+    "submissionId": "2214180665",
+    "timestamp": "1796924565",
+    "path": "Easy/0345_Reverse_Vowels_of_a_String.cpp"
+  },
+  {
     "problemId": "372",
     "problemTitle": "Super Pow",
     "problemSlug": "super-pow",
