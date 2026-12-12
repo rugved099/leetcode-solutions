@@ -264,6 +264,20 @@
     "path": "Easy/0345_Reverse_Vowels_of_a_String.cpp"
   },
   {
+    "platform": "LeetCode",
+    "problemId": "349",
+    "problemTitle": "Intersection of Two Arrays",
+    "problemSlug": "intersection-of-two-arrays",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "12 ms",
+    "memory": "14.2 MB",
+    "submissionId": "2215562606",
+    "timestamp": "1797094347",
+    "path": "Easy/0349_Intersection_of_Two_Arrays.cpp"
+  },
+  {
     "problemId": "372",
     "problemTitle": "Super Pow",
     "problemSlug": "super-pow",
