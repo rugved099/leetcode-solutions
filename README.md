@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-Total Solved: 49
+Total Solved: 50
 
 ## Easy
 
-- Reverse Vowels of a String ([C++](Easy/0345_Reverse_Vowels_of_a_String.cpp))
+- Intersection of Two Arrays ([C++](Easy/0349_Intersection_of_Two_Arrays.cpp))
 - Merge Two Sorted Lists ([C++](Easy/0021_Merge_Two_Sorted_Lists.cpp))
 - Remove Duplicates from Sorted List ([C++](Easy/0083_Remove_Duplicates_from_Sorted_List.cpp))
 - Linked List Cycle ([C++](Easy/0141_Linked_List_Cycle.cpp))
@@ -18,6 +18,7 @@ Total Solved: 49
 - Add Digits ([C++](Easy/0258_Add_Digits.cpp))
 - Power of Four ([C++](Easy/0342_Power_of_Four.cpp))
 - Reverse String ([C++](Easy/0344_Reverse_String.cpp))
+- Reverse Vowels of a String ([C++](Easy/0345_Reverse_Vowels_of_a_String.cpp))
 - Perfect Number ([C++](Easy/0507_Perfect_Number.cpp))
 - Self Dividing Numbers ([C++](Easy/0728_Self_Dividing_Numbers.cpp))
 - Lemonade Change ([C++](Easy/0890_Lemonade_Change.cpp))
@@ -65,7 +66,7 @@ Total Solved: 49
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 38 |
+| Easy | 39 |
 | Medium | 11 |
 | Hard | 0 |
 
