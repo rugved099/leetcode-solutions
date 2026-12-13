@@ -474,6 +474,20 @@
     "path": "Easy/1677_Matrix_Diagonal_Sum.cpp"
   },
   {
+    "platform": "LeetCode",
+    "problemId": "1954",
+    "problemTitle": "Replace All Digits with Characters",
+    "problemSlug": "replace-all-digits-with-characters",
+    "difficulty": "Easy",
+    "language": "C++",
+    "extension": "cpp",
+    "runtime": "0 ms",
+    "memory": "8.2 MB",
+    "submissionId": "2215911544",
+    "timestamp": "1797139332",
+    "path": "Easy/1954_Replace_All_Digits_with_Characters.cpp"
+  },
+  {
     "problemId": "2099",
     "problemTitle": "Number of Strings That Appear as Substrings in Word",
     "problemSlug": "number-of-strings-that-appear-as-substrings-in-word",
